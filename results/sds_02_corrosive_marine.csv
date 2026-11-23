@@ -1,0 +1,26 @@
+section,box,item,field,value,page
+product,1.1,,product_name,TEST ACID B,1
+product,Header,,sds_version,1.4,1
+product,Header,,revision_date,2025-11-20,1
+product,1.3,,supplier,"Testchem Synthetic Ltd, 1 Sample Street, Testtown, Testland",1
+product,Header,,language,en,
+product,1/2,,ufi,,
+s2,2,H-statement 1,h_statement,H314 Causes severe skin burns and eye damage.,1
+s2,2,H-statement 2,h_statement,H410 Very toxic to aquatic life with long lasting effects.,1
+s2p,2,P-statement 1,p_statement,,
+s2euh,2,EUH-statement 1,euh_statement,,
+s3,3,Ingredient 1,ingredient_name,,
+s9,9.1 (i),,flash_point,Not applicable,2
+s9,9.1 (j),,boiling_point,Not determined,2
+s14,14.1,,un_number,UN 3264,2
+s14,14.2,Name 1 (all),proper_shipping_name,"CORROSIVE LIQUID, ACIDIC, INORGANIC, N.O.S. (TEST ACID B)",2
+s14,14.3,,hazard_class,8,2
+s14,14.3,,subsidiary_risk,,2
+s14,14.4,,packing_group,II,2
+s14,14.5,,environmentally_hazardous,yes,2
+s14,14.5,,marine_pollutant,yes,2
+s14,14.5,,environmental_text,Environmentally hazardous. Marine pollutant: yes,2
+s14,14.6,,special_precautions,"Tunnel restriction code (E). EmS: F-A, S-B",2
+s14,14.6,,tunnel_code,(E),2
+s14,14.6,,ems,"F-A, S-B",2
+s14,14.7,,bulk_maritime,Not applicable,2

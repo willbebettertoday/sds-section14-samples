@@ -1,0 +1,27 @@
+section,box,item,field,value,page
+product,1.1,,product_name,TEST SOLVENT A,1
+product,Header,,sds_version,2.1,1
+product,Header,,revision_date,2026-03-04,1
+product,1.3,,supplier,"Testchem Synthetic Ltd, 1 Sample Street, Testtown, Testland",1
+product,Header,,language,en,
+product,1/2,,ufi,,
+s2,2,H-statement 1,h_statement,H225 Highly flammable liquid and vapour.,1
+s2,2,H-statement 2,h_statement,H319 Causes serious eye irritation.,1
+s2,2,H-statement 3,h_statement,H336 May cause drowsiness or dizziness.,1
+s2p,2,P-statement 1,p_statement,,
+s2euh,2,EUH-statement 1,euh_statement,,
+s3,3,Ingredient 1,ingredient_name,,
+s9,9.1 (i),,flash_point,12 °C (closed cup),1
+s9,9.1 (j),,boiling_point,78 °C,1
+s14,14.1,,un_number,UN 1993,2
+s14,14.2,Name 1 (all),proper_shipping_name,"FLAMMABLE LIQUID, N.O.S. (TEST SOLVENT A)",2
+s14,14.3,,hazard_class,3,2
+s14,14.3,,subsidiary_risk,,2
+s14,14.4,,packing_group,II,2
+s14,14.5,,environmentally_hazardous,no,2
+s14,14.5,,marine_pollutant,no,2
+s14,14.5,,environmental_text,Not environmentally hazardous. Marine pollutant: no,2
+s14,14.6,,special_precautions,"Tunnel restriction code (D/E). EmS: F-E, S-E",2
+s14,14.6,,tunnel_code,(D/E),2
+s14,14.6,,ems,"F-E, S-E",2
+s14,14.7,,bulk_maritime,Not applicable,2
