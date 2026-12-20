@@ -11,13 +11,13 @@ s2euh,2,EUH-statement 1,euh_statement,,
 s3,3,Ingredient 1,ingredient_name,,
 s9,9.1 (i),,flash_point,> 100 °C,1
 s9,9.1 (j),,boiling_point,100 °C,1
-s14,14.1,,un_number,,1
-s14,14.2,Name 1 (all),proper_shipping_name,,
-s14,14.3,,hazard_class,,1
+s14,14.1,,un_number,Not applicable,1
+s14,14.2,Name 1 (all),proper_shipping_name,Not applicable,1
+s14,14.3,,hazard_class,Not applicable,1
 s14,14.3,,subsidiary_risk,,1
-s14,14.4,,packing_group,,1
-s14,14.5,,environmentally_hazardous,,1
-s14,14.5,,marine_pollutant,,1
+s14,14.4,,packing_group,Not applicable,1
+s14,14.5,,environmentally_hazardous,Not applicable,1
+s14,14.5,,marine_pollutant,Not applicable,1
 s14,14.5,,environmental_text,Not applicable,1
 s14,14.6,,special_precautions,None,1
 s14,14.6,,tunnel_code,,1

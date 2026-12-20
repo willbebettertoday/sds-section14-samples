@@ -14,6 +14,8 @@ The CSV files are the answer key for each sheet (the values the sheet prints, wi
 of FreightParse's SDS check: one line per field, `section, box, item, field, value, page`. A field the sheet does not
 print is a line with an empty value, so a gap shows at once.
 
+None of the three sheets has a section 3 (composition), so ingredient names and CAS numbers are not tested here.
+
 ## What section 14 must contain
 
 Section 14 of a safety data sheet gives seven items, or says why one does not apply (Annex II to Regulation (EC)
